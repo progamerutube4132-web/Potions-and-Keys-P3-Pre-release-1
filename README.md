@@ -40,11 +40,6 @@ cd potions-and-keys-part-2
 
 > ⚠️ This script imports a companion module, `Potionsandkeyspart2loop.py`, which must be in the same folder — it provides the `map()` and `Stats()` functions shown below.
 
-### Running the Game
-
-```bash
-python <your_main_script>.py
-```
 
 ### Map
 
@@ -99,7 +94,7 @@ Collect a key and a potion, then head to the Weapon Room to roll for a weapon. U
 
 This is **Pre-Release 1** — an early look at the game. Things to expect:
 
-- Incomplete content / placeholder text
+-  / Safety Features - Have to type some commands twice for them to work
 - Possible bugs or crashes
 - Features still in progress
 
